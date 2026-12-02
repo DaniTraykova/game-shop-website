@@ -1,0 +1,35 @@
+.adminInput,
+.adminInput:focus{
+    background: var(--primary);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: none;
+}
+
+.adminInput option{
+    background: var(--primary);
+}
+
+.adminBtn{
+    padding: 10px 22px;
+    border: none;
+    border-radius: 12px;
+    color: #ffffff;
+    background: var(--secondary);
+}
+
+.adminBtn.secondary{
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.adminActions a{
+    color: #ffffff;
+    margin-right: 12px;
+    font-size: 1.2rem;
+}
+
+.adminInput::placeholder {
+    color: #9c9c9c;
+    opacity: 1;
+}

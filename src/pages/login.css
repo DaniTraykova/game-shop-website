@@ -1,0 +1,66 @@
+.loginPage{
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--bgColor);
+}
+
+.loginCard{
+    width: 380px;
+    max-width: 92vw;
+    padding: 40px 35px;
+    border-radius: 20px;
+    background: var(--bgColor);
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, 0.1),
+        5px 5px 15px rgba(0, 0, 0, 0.35);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.loginCard h1{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.8rem;
+}
+
+.authInput,
+.authInput:focus{
+    background: var(--primary);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: none;
+    padding: 12px 15px;
+}
+
+.authBtn{
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    color: #ffffff;
+    font-weight: 500;
+    background: var(--secondary);
+}
+
+.authBtn:disabled{
+    opacity: 0.6;
+}
+
+.authSwitch{
+    color: #9c9c9c;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.authSwitch a{
+    color: var(--secondary);
+    text-decoration: none;
+}
+
+.authMessage{
+    color: #ffb4b4;
+    font-size: 0.9rem;
+}

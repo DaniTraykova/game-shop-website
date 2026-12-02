@@ -1,0 +1,10 @@
+.gameCard .gameRating,
+.libraryCard .gameRating {
+    font-size: 1.3rem;
+    color: var(--secondary);
+}
+
+.gameCard .gameRating i,
+.libraryCard .gameRating i {
+    margin-left: 2px;
+}
