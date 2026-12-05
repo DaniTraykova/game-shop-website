@@ -34,6 +34,11 @@ const filterListData = [
     name: 'Action',
     active: false,
 },
+{
+    id: 8,
+    name: 'Adventure',
+    active: false,
+},
 ];
 
 export default filterListData;
